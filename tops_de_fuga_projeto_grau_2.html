@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>TOPS DE FUGA | Projeto Grau 2</title>
+<style>
+:root{--bg:#0b0d10;--panel:#151920;--line:#282e38;--text:#f5f7fa;--muted:#9ba5b4;--gold:#f4c542;--red:#ff4d4d}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#202632 0,#0b0d10 48%);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+header{padding:34px 16px 26px;text-align:center;border-bottom:1px solid var(--line)}
+.kicker{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.22em}
+h1{font-size:clamp(2rem,9vw,3.5rem);line-height:1;margin:12px 0 8px;font-weight:900;font-style:italic}
+h1 span{color:var(--gold)}
+header p{color:var(--muted);margin:0;font-size:.95rem}
+main{max-width:760px;margin:auto;padding:20px 14px 40px}
+.banner{background:linear-gradient(110deg,#f4c542,#ff9d36);color:#111;border-radius:16px;padding:17px;margin-bottom:20px}
+.banner strong{display:block;font-size:1.15rem}
+.banner small{display:block;margin-top:5px}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 2px 12px}
+.section-title h2{font-size:1.1rem;margin:0}
+.pill{font-size:.72rem;background:#252b35;color:var(--gold);padding:6px 9px;border-radius:99px}
+.rank-list{display:grid;gap:10px}
+.player{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px}
+.position{width:42px;height:42px;display:grid;place-items:center;border-radius:11px;background:#252b35;font-weight:900;font-size:1.1rem}
+.player:nth-child(1) .position{background:var(--gold);color:#111}
+.player:nth-child(2) .position{background:#c8d0dc;color:#111}
+.player:nth-child(3) .position{background:#c58c62;color:#111}
+.name{font-weight:800;font-size:1rem;overflow-wrap:anywhere}
+.sub{font-size:.78rem;color:var(--muted);margin-top:4px}
+.points{text-align:right;font-weight:900;color:var(--gold);white-space:nowrap}
+.points small{display:block;font-size:.68rem;color:var(--muted);font-weight:500;margin-top:3px}
+.note{margin-top:18px;color:var(--muted);font-size:.82rem;line-height:1.5}
+footer{text-align:center;border-top:1px solid var(--line);padding:20px 12px;color:var(--muted);font-size:.78rem}
+footer strong{color:var(--gold)}
+@media(min-width:600px){main{padding-top:28px}.player{padding:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">COMUNIDADE • PROJETO GRAU 2</div>
+  <h1>TOPS <span>DE FUGA</span></h1>
+  <p>O ranking da comunidade — destaque para os melhores jogadores.</p>
+</header>
+<main>
+  <div class="banner"><strong>🏆 RANKING OFICIAL DA COMUNIDADE</strong><small>Temporada 1 · Atualização manual pelo administrador</small></div>
+  <div class="section-title"><h2>🔥 Top 10 jogadores</h2><span class="pill">RANKING</span></div>
+  <section class="rank-list" aria-label="Ranking dos jogadores">
+    <article class="player"><div class="position">1</div><div><div class="name">Jogador 1</div><div class="sub">Líder do ranking</div></div><div class="points">1.000<small>pontos</small></div></article>
+    <article class="player"><div class="position">2</div><div><div class="name">Jogador 2</div><div class="sub">Vice-líder</div></div><div class="points">850<small>pontos</small></div></article>
+    <article class="player"><div class="position">3</div><div><div class="name">Jogador 3</div><div class="sub">Top 3</div></div><div class="points">720<small>pontos</small></div></article>
+    <article class="player"><div class="position">4</div><div><div class="name">Jogador 4</div><div class="sub">Classificado</div></div><div class="points">610<small>pontos</small></div></article>
+    <article class="player"><div class="position">5</div><div><div class="name">Jogador 5</div><div class="sub">Classificado</div></div><div class="points">500<small>pontos</small></div></article>
+    <article class="player"><div class="position">6</div><div><div class="name">Jogador 6</div><div class="sub">Classificado</div></div><div class="points">420<small>pontos</small></div></article>
+    <article class="player"><div class="position">7</div><div><div class="name">Jogador 7</div><div class="sub">Classificado</div></div><div class="points">350<small>pontos</small></div></article>
+    <article class="player"><div class="position">8</div><div><div class="name">Jogador 8</div><div class="sub">Classificado</div></div><div class="points">280<small>pontos</small></div></article>
+    <article class="player"><div class="position">9</div><div><div class="name">Jogador 9</div><div class="sub">Classificado</div></div><div class="points">200<small>pontos</small></div></article>
+    <article class="player"><div class="position">10</div><div><div class="name">Jogador 10</div><div class="sub">Classificado</div></div><div class="points">100<small>pontos</small></div></article>
+  </section>
+  <p class="note">Aviso: este é um modelo inicial. Os nomes e pontos são exemplos, não resultados reais do jogo. O ranking precisa ser atualizado pelo administrador; ainda não recebe pontuações automaticamente.</p>
+</main>
+<footer><strong>TOPS DE FUGA</strong> · Site comunitário feito por fãs. Não oficial nem afiliado aos criadores do Projeto Grau 2.</footer>
+</body>
+</html>
